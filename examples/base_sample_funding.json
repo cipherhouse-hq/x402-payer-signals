@@ -1,0 +1,754 @@
+{
+ "errors": [],
+ "funders": {
+  "0x07ae8551be970cb1cca11dd7a11f47ae82e70e67": {
+   "nonce": 2024389,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0x19cb617fba0b4bdfa1f9dbc3b79fa79ed50b43e4": {
+   "nonce": 0,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7": {
+   "nonce": 103,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 13,
+   "window_usdc_recipients": 3
+  },
+  "0x23e359ecab56210f4b8b559218c4d27a85b052b8": {
+   "nonce": 44,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0x24c7f5509ff1a9311c32af885e88b2c418c87249": {
+   "nonce": 1,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0x260e18591371a6e7a3da0ac5f9d47ff06508b61f": {
+   "nonce": 370,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 1
+  },
+  "0x382887563f931cb4f39c8ae3a77b7ecbd3dcf344": {
+   "nonce": 152,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0x3b537fe24a2dd3312face1357083c02e966bfe6c": {
+   "nonce": 3,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 0,
+   "window_usdc_recipients": 1
+  },
+  "0x3fb1413adb2aadb1c84f34e762d9cacfd8b068c1": {
+   "nonce": 1,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 2
+  },
+  "0x4069560641ec74acfc74ddec64181f588c64e3a7": {
+   "nonce": 6,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 0,
+   "window_usdc_recipients": 0
+  },
+  "0x4b5c71082d027d16d2a146465d66f9eec11634f6": {
+   "nonce": 1,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 4,
+   "window_usdc_recipients": 4167
+  },
+  "0x6ab0bc1d16a9d59504cfa858def210f9ddadd53d": {
+   "nonce": 407,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 2,
+   "window_usdc_recipients": 0
+  },
+  "0x6d972face16949401b6ac0ad0442a1522d3524b1": {
+   "nonce": 1,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0x966c9c7ce9d29478a38dbc38084c3bb9cb31aba5": {
+   "nonce": 0,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0xa639dfd940c69e4a03db307aa07d9a44e1b764f6": {
+   "nonce": 7,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0xb1f9ee64333564050964241688899166307d446e": {
+   "nonce": 11,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0xb3fa60a3f43a3930b877d06b28d6e020c0599aef": {
+   "nonce": 1,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 1
+  },
+  "0xb3fdafb0986a98b03eafa58ed535abb8277e9aef": {
+   "nonce": 1,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 1
+  },
+  "0xbaed383ede0e5d9d72430661f3285daa77e9439f": {
+   "nonce": 2139943,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0xbf2f1213f47e76f1c1d9b7a536f2cb8b347d59b4": {
+   "nonce": 1,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 4216
+  },
+  "0xc67d94504696960ba0f2e7c3fee703950734c00a": {
+   "nonce": 65,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0xcb87aec91ec9de36cd1c8126d00d08f1ddc628a8": {
+   "nonce": 2,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 0,
+   "window_usdc_recipients": 1
+  },
+  "0xd452303644de6226ee833f42b97e58c1370876bd": {
+   "nonce": 6,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 2
+  },
+  "0xd86cadb414171d1155aa88076504763f7de32805": {
+   "nonce": 947025,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0xeebbe067fbbbcc1f92c32d756358e1067a2bc79f": {
+   "nonce": 1,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0xf70da97812cb96acdf810712aa562db8dfa3dbef": {
+   "nonce": 17321309,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 3,
+   "window_usdc_recipients": 0
+  },
+  "0xf7929fee969520ee8991bddae7b32ee263062d60": {
+   "nonce": 0,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 0
+  },
+  "0xf878c003a359ef5ea703614c6bf40e96703e0269": {
+   "nonce": 3,
+   "outgoing_logs_too_large": false,
+   "unrelated_funded": 1,
+   "window_usdc_recipients": 1
+  }
+ },
+ "lookback_days": 730.0,
+ "lookback_start_block": 23685793,
+ "pay_to_funded": {
+  "0xe9030014f5dae217d0a152f02a043567b16c1abf": []
+ },
+ "pay_to_funders": {
+  "0xe9030014f5dae217d0a152f02a043567b16c1abf": [
+   "0x3b537fe24a2dd3312face1357083c02e966bfe6c",
+   "0x4069560641ec74acfc74ddec64181f588c64e3a7",
+   "0xcb87aec91ec9de36cd1c8126d00d08f1ddc628a8"
+  ]
+ },
+ "payers": {
+  "0x024b82335c29fa5606a8ea5c1d24fc9ead50700c": {
+   "code": "0x",
+   "first_active_block": 51399351,
+   "first_active_ts": 1789588049,
+   "first_funder": "0x07ae8551be970cb1cca11dd7a11f47ae82e70e67",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x07ae8551be970cb1cca11dd7a11f47ae82e70e67"
+   ],
+   "nonce": 475,
+   "older_than_lookback": false
+  },
+  "0x07be90a9ea6dacb41f448bbcbb6f65b22e6613a9": {
+   "code": "0x",
+   "first_active_block": 63018890,
+   "first_active_ts": 1795794153,
+   "first_funder": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0xf70da97812cb96acdf810712aa562db8dfa3dbef"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x0818e724d2c75861b85698dd451b995c1597191d": {
+   "code": "0x",
+   "first_active_block": 60155054,
+   "first_active_ts": 1795221386,
+   "first_funder": "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x102a3b169060b54d9e95b74ddf35090daa683d2d": {
+   "code": "0x",
+   "first_active_block": 57185808,
+   "first_active_ts": 1794627537,
+   "first_funder": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0xf70da97812cb96acdf810712aa562db8dfa3dbef"
+   ],
+   "nonce": 9,
+   "older_than_lookback": false
+  },
+  "0x2ed0ace4998c3e3e42d86e3d07c139718d55b7ac": {
+   "code": "0x",
+   "first_active_block": 46595122,
+   "first_active_ts": 1779979591,
+   "first_funder": null,
+   "first_funding_asset": "unknown",
+   "funders": [],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x30a6cb9170bf5dbb9e92614b1bf26a33920a641e": {
+   "code": "0x",
+   "first_active_block": 43492553,
+   "first_active_ts": 1773774453,
+   "first_funder": "0x260e18591371a6e7a3da0ac5f9d47ff06508b61f",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x260e18591371a6e7a3da0ac5f9d47ff06508b61f"
+   ],
+   "nonce": 12705,
+   "older_than_lookback": false
+  },
+  "0x31929009a5cd24630e213e53c57e01b33510a050": {
+   "code": "0x",
+   "first_active_block": 60113716,
+   "first_active_ts": 1795213118,
+   "first_funder": "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x34f8878ae60edd48f0d6ce500654c407b7d6dd53": {
+   "code": "0x",
+   "first_active_block": 50930971,
+   "first_active_ts": 1788651289,
+   "first_funder": "0x6ab0bc1d16a9d59504cfa858def210f9ddadd53d",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x6ab0bc1d16a9d59504cfa858def210f9ddadd53d"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x35fe83e85f949b7235595a76782296c6c9c3c030": {
+   "code": "0x",
+   "first_active_block": 53210217,
+   "first_active_ts": 1793209781,
+   "first_funder": "0x4b5c71082d027d16d2a146465d66f9eec11634f6",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x4b5c71082d027d16d2a146465d66f9eec11634f6"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x407dd77bdae9bfffa330b79bb448a05d26e32b72": {
+   "code": "0x",
+   "first_active_block": 60113706,
+   "first_active_ts": 1795213116,
+   "first_funder": "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x42e862061c3cf5667bdbe1462f2284dcc9a566f3": {
+   "code": "0x",
+   "first_active_block": 46681815,
+   "first_active_ts": 1780152977,
+   "first_funder": null,
+   "first_funding_asset": "unknown",
+   "funders": [],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x4bb694ab725f9dd1e29749badf398df824861875": {
+   "code": "contract",
+   "first_active_block": 68206189,
+   "first_active_ts": 1796831613,
+   "first_funder": "0xb1f9ee64333564050964241688899166307d446e",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0xb1f9ee64333564050964241688899166307d446e"
+   ],
+   "nonce": 1,
+   "older_than_lookback": false
+  },
+  "0x564f7226291d04c9a4de1d1c134f3ae51d4edbf0": {
+   "code": "0x",
+   "first_active_block": 61013563,
+   "first_active_ts": 1795393088,
+   "first_funder": "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x5d224e9eb48902c542f0a736ec9ca9cc7ee50cff": {
+   "code": "0x",
+   "first_active_block": 61891684,
+   "first_active_ts": 1795568712,
+   "first_funder": "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x607ed90926701eca8fa252f965a05fb458261e30": {
+   "code": "0x",
+   "first_active_block": 59548689,
+   "first_active_ts": 1795100113,
+   "first_funder": "0x966c9c7ce9d29478a38dbc38084c3bb9cb31aba5",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x966c9c7ce9d29478a38dbc38084c3bb9cb31aba5"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x66456a9a5dfc0f25e349e37907e72d533a57325a": {
+   "code": "0x",
+   "first_active_block": 46669461,
+   "first_active_ts": 1780128269,
+   "first_funder": null,
+   "first_funding_asset": "unknown",
+   "funders": [],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x679ecda12e6a1f9fbe16dd91f73c43b86a1f54b2": {
+   "code": "0x",
+   "first_active_block": 52972514,
+   "first_active_ts": 1792734375,
+   "first_funder": "0x4b5c71082d027d16d2a146465d66f9eec11634f6",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x4b5c71082d027d16d2a146465d66f9eec11634f6"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x6f9649e131ecc8f1d1099a8dc7a17ee5a2470b51": {
+   "code": "0x",
+   "first_active_block": 41812186,
+   "first_active_ts": 1770413719,
+   "first_funder": "0xd86cadb414171d1155aa88076504763f7de32805",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0xd86cadb414171d1155aa88076504763f7de32805"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x79015c7b3489648c71b2024461f6f44186f5c165": {
+   "code": "0x",
+   "first_active_block": 46670605,
+   "first_active_ts": 1780130557,
+   "first_funder": null,
+   "first_funding_asset": "unknown",
+   "funders": [],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x79f896ff38691931fc2494610c106ad755e6f758": {
+   "code": "0x",
+   "first_active_block": 48716616,
+   "first_active_ts": 1784222579,
+   "first_funder": "0x4b5c71082d027d16d2a146465d66f9eec11634f6",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x4b5c71082d027d16d2a146465d66f9eec11634f6"
+   ],
+   "nonce": 1,
+   "older_than_lookback": false
+  },
+  "0x7f0a7656a036303ec9f0068665585495c6781874": {
+   "code": "0x",
+   "first_active_block": 69134724,
+   "first_active_ts": 1797017320,
+   "first_funder": "0xf878c003a359ef5ea703614c6bf40e96703e0269",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0xf878c003a359ef5ea703614c6bf40e96703e0269"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x8e843872e88b100feefca3db632d23b30df20af7": {
+   "code": "0x",
+   "first_active_block": 46668612,
+   "first_active_ts": 1780126571,
+   "first_funder": null,
+   "first_funding_asset": "unknown",
+   "funders": [],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x9778f06eec4b21c944305d5122f25ff3cb3db21d": {
+   "code": "0x",
+   "first_active_block": 46877477,
+   "first_active_ts": 1780544301,
+   "first_funder": null,
+   "first_funding_asset": "unknown",
+   "funders": [],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x9b4fc704a614bbed367d87136d0673860efdafcc": {
+   "code": "0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b",
+   "first_active_block": 52154305,
+   "first_active_ts": 1791097957,
+   "first_funder": "0xa639dfd940c69e4a03db307aa07d9a44e1b764f6",
+   "first_funding_asset": "ETH",
+   "funders": [
+    "0xa639dfd940c69e4a03db307aa07d9a44e1b764f6"
+   ],
+   "nonce": 90,
+   "older_than_lookback": false
+  },
+  "0x9c89baa83df84d2962ff01fa6f5f46960a4a343e": {
+   "code": "0x",
+   "first_active_block": 53060000,
+   "first_active_ts": 1792909347,
+   "first_funder": "0xeebbe067fbbbcc1f92c32d756358e1067a2bc79f",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0xeebbe067fbbbcc1f92c32d756358e1067a2bc79f"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0x9d42eba8868cfd38a50ba615ee0cf903f1bbece9": {
+   "code": "0x",
+   "first_active_block": 52453003,
+   "first_active_ts": 1791695353,
+   "first_funder": "0x4b5c71082d027d16d2a146465d66f9eec11634f6",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x3fb1413adb2aadb1c84f34e762d9cacfd8b068c1",
+    "0x4b5c71082d027d16d2a146465d66f9eec11634f6"
+   ],
+   "nonce": 3,
+   "older_than_lookback": false
+  },
+  "0x9e854d513ec158d20d8506ba66e47cbe187ec25d": {
+   "code": "0x",
+   "first_active_block": 46667145,
+   "first_active_ts": 1780123637,
+   "first_funder": null,
+   "first_funding_asset": "unknown",
+   "funders": [],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xa011acb846f5bc25e8a3795e1a7a40107aed4dde": {
+   "code": "0x",
+   "first_active_block": 61013550,
+   "first_active_ts": 1795393085,
+   "first_funder": "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xa1af2fccb652edf875ba3cfc3226a2eb5aff4823": {
+   "code": "0x",
+   "first_active_block": 61462235,
+   "first_active_ts": 1795482822,
+   "first_funder": "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xa218b914bec73f2140dd0e9c4b0b44b74a9f607c": {
+   "code": "0x",
+   "first_active_block": 61891701,
+   "first_active_ts": 1795568715,
+   "first_funder": "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xa79e18ed0f509f94e63d076d3b4bb4f829fbee5a": {
+   "code": "0x",
+   "first_active_block": 62226140,
+   "first_active_ts": 1795635603,
+   "first_funder": "0x24c7f5509ff1a9311c32af885e88b2c418c87249",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x24c7f5509ff1a9311c32af885e88b2c418c87249"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xa88070b8a4e2b1e3cd63f401b6429db7c089a8f8": {
+   "code": "0x",
+   "first_active_block": 64553333,
+   "first_active_ts": 1796101042,
+   "first_funder": "0xf7929fee969520ee8991bddae7b32ee263062d60",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0xd452303644de6226ee833f42b97e58c1370876bd",
+    "0xf7929fee969520ee8991bddae7b32ee263062d60"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xae7c34b72d0f49605ee2448c5f0d0ecfb4fcfec8": {
+   "code": "0x",
+   "first_active_block": 46848952,
+   "first_active_ts": 1780487251,
+   "first_funder": "0xc67d94504696960ba0f2e7c3fee703950734c00a",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0xc67d94504696960ba0f2e7c3fee703950734c00a"
+   ],
+   "nonce": 2,
+   "older_than_lookback": false
+  },
+  "0xb0cff36f47a2dc6762bad21998f4c2628d48fc64": {
+   "code": "0x",
+   "first_active_block": 51750060,
+   "first_active_ts": 1790289467,
+   "first_funder": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0xf70da97812cb96acdf810712aa562db8dfa3dbef"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xb950648ff2f5364c177583531ea4701e5f2e8cb9": {
+   "code": "0x",
+   "first_active_block": 46682099,
+   "first_active_ts": 1780153545,
+   "first_funder": null,
+   "first_funding_asset": "unknown",
+   "funders": [],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xc922647c0f3989f5cee64ee69191d0699c3949d9": {
+   "code": "0x",
+   "first_active_block": 46597821,
+   "first_active_ts": 1779984989,
+   "first_funder": null,
+   "first_funding_asset": "unknown",
+   "funders": [],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xcc8c44ad3dc2a58d841c3eb26131e49b22665ef8": {
+   "code": "0x",
+   "first_active_block": 41919826,
+   "first_active_ts": 1770628999,
+   "first_funder": "0x382887563f931cb4f39c8ae3a77b7ecbd3dcf344",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x382887563f931cb4f39c8ae3a77b7ecbd3dcf344",
+    "0xbf2f1213f47e76f1c1d9b7a536f2cb8b347d59b4"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xd7e84e2cb463030da5c49f219ee744dcb649a978": {
+   "code": "0x",
+   "first_active_block": 61013554,
+   "first_active_ts": 1795393086,
+   "first_funder": "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xdeafcd44c2509ac1ac6ea431a8b8701b337cb943": {
+   "code": "0x",
+   "first_active_block": 46758925,
+   "first_active_ts": 1780307197,
+   "first_funder": "0x23e359ecab56210f4b8b559218c4d27a85b052b8",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x23e359ecab56210f4b8b559218c4d27a85b052b8",
+    "0xb3fa60a3f43a3930b877d06b28d6e020c0599aef",
+    "0xb3fdafb0986a98b03eafa58ed535abb8277e9aef"
+   ],
+   "nonce": 358,
+   "older_than_lookback": false
+  },
+  "0xe167fa8a65acc4ef49a01896a43c8e82a879f435": {
+   "code": "0x",
+   "first_active_block": 59297207,
+   "first_active_ts": 1795049817,
+   "first_funder": "0x6d972face16949401b6ac0ad0442a1522d3524b1",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x6d972face16949401b6ac0ad0442a1522d3524b1"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xe6f22c86edcc3f7221b279249bf06d6d33afa807": {
+   "code": "0x",
+   "first_active_block": 60113711,
+   "first_active_ts": 1795213117,
+   "first_funder": "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xf22bfcd4ef0fa11b680ffc037b70ada900f3ec0a": {
+   "code": "0x",
+   "first_active_block": 60113722,
+   "first_active_ts": 1795213120,
+   "first_funder": "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xf41d49d60c96051c282d86015bbf390c88912f18": {
+   "code": "0x",
+   "first_active_block": 60155038,
+   "first_active_ts": 1795221383,
+   "first_funder": "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xf4cc7505156740f94f7891ba89c63e47a45e87df": {
+   "code": "0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b",
+   "first_active_block": 50697039,
+   "first_active_ts": 1788183425,
+   "first_funder": "0xbaed383ede0e5d9d72430661f3285daa77e9439f",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0xbaed383ede0e5d9d72430661f3285daa77e9439f"
+   ],
+   "nonce": 1,
+   "older_than_lookback": false
+  },
+  "0xfae84cfe1b5e02448d274350753bd06305b0119b": {
+   "code": "0x",
+   "first_active_block": 51395391,
+   "first_active_ts": 1789580129,
+   "first_funder": "0x6ab0bc1d16a9d59504cfa858def210f9ddadd53d",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x6ab0bc1d16a9d59504cfa858def210f9ddadd53d"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xfb821276b3d9b89798e4db7ad293ffdcf2376633": {
+   "code": "0x",
+   "first_active_block": 60155033,
+   "first_active_ts": 1795221382,
+   "first_funder": "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x1e36964cea36a2d06ff43cc51e61c5abe9897eb7"
+   ],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xfeec35b8c2de33f288fd5f7c4f3c947df4a3799a": {
+   "code": "0x",
+   "first_active_block": 46597492,
+   "first_active_ts": 1779984331,
+   "first_funder": null,
+   "first_funding_asset": "unknown",
+   "funders": [],
+   "nonce": 0,
+   "older_than_lookback": false
+  },
+  "0xff0e58f29d1161e9b0f8ab80b4a0cb22764716a5": {
+   "code": "0x",
+   "first_active_block": 52547784,
+   "first_active_ts": 1791884915,
+   "first_funder": "0x19cb617fba0b4bdfa1f9dbc3b79fa79ed50b43e4",
+   "first_funding_asset": "USDC",
+   "funders": [
+    "0x19cb617fba0b4bdfa1f9dbc3b79fa79ed50b43e4"
+   ],
+   "nonce": 2,
+   "older_than_lookback": false
+  }
+ },
+ "reference_block": 70212796,
+ "reference_ts": 1797232934,
+ "rpc_requests": 626,
+ "schema": "x402-payer-signals/funding@1",
+ "seller": "0xe9030014f5dae217d0a152f02a043567b16c1abf",
+ "window_start_block": 69780796
+}

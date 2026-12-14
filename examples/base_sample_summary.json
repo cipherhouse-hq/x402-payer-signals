@@ -1,0 +1,72 @@
+{
+  "estimated_organic_share": 0.25,
+  "estimated_organic_settlement_share": 0.4181,
+  "total_settlements": 1134,
+  "total_payers": 48,
+  "classified_payers": 24,
+  "insufficient_data_payers": 24,
+  "payer_counts": {
+    "operator_test": 0,
+    "human": 0,
+    "agent": 6,
+    "script": 18,
+    "insufficient_data": 24
+  },
+  "signals_fired": [
+    "common_funder",
+    "cadence_regularity",
+    "identical_amounts",
+    "wallet_age",
+    "funder_confound_annotation"
+  ],
+  "signals": {
+    "common_funder": {
+      "fired": true,
+      "shared_funder_clusters": 2,
+      "payers_in_shared_funder_clusters": 15,
+      "operator_test_matches": 0
+    },
+    "circular_flow": {
+      "fired": false,
+      "cycles": 0,
+      "addresses_in_cycles": 0
+    },
+    "cadence_regularity": {
+      "fired": true,
+      "near_constant_cadence_payers": 0,
+      "mechanical_cadence_payers": 9
+    },
+    "identical_amounts": {
+      "fired": true,
+      "payers": 11
+    },
+    "payer_concentration": {
+      "fired": false,
+      "basis": "settlements",
+      "total_settlements": 1134,
+      "distinct_payers": 48,
+      "top_payer_settlements": 224,
+      "top_payer_share": 0.1975,
+      "top3_payer_share": 0.5,
+      "top10_payer_share": 0.8148
+    },
+    "wallet_age": {
+      "fired": true,
+      "young_wallets": 2,
+      "checked_wallets": 48,
+      "older_than_lookback": 0,
+      "median_age_days": 56.34,
+      "young_threshold_days": 7.0
+    },
+    "funder_confound": {
+      "fired": true,
+      "confounded_payers": 7,
+      "by_kind": {
+        "custodial_or_router": 7
+      },
+      "is_confound_only": true
+    }
+  },
+  "summary": "Estimated organic share: 25.0% of classified payers (6/24; 24 insufficient_data).",
+  "disclaimer": "Heuristic estimate derived exclusively from public onchain data; not proof of identity, wash trading, or intent."
+}

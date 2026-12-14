@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x402-payer-signals"
+version = "0.1.0"
+description = "Heuristic onchain signals and CLI for estimating organic vs manufactured x402 payment activity on Base."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [
+    { name = "CipherHouse", email = "cipherhouse@ratingplay.cc" },
+]
+keywords = [
+    "x402",
+    "base",
+    "usdc",
+    "onchain-analytics",
+    "wash-trading-detection",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+x402-signals = "x402_payer_signals.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/cipherhouse-hq/x402-payer-signals"
+Repository = "https://github.com/cipherhouse-hq/x402-payer-signals"
+Issues = "https://github.com/cipherhouse-hq/x402-payer-signals/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+x402_payer_signals = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

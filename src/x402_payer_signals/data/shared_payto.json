@@ -1,0 +1,24 @@
+{
+  "description": "Known Base mainnet (eip155:8453) shared x402 receiving (payTo) addresses where multiple distinct APIs or agents route payments to one address. Distinct payTo counts are treated as a lower bound for payers spending mostly (>50%) at these addresses.",
+  "addresses": [
+    {
+      "address": "0xFFc458dB291b4ABcE020fE3de4f91F2770E537b1",
+      "name": "PayAPI House",
+      "label": "Multi-agent house address (60 agents share it)",
+      "agent_count": 60,
+      "network": "eip155:8453",
+      "url": "https://payapi.market",
+      "evidence_urls": [
+        "https://payapi.market/api/listings",
+        "https://currency.payapi.market/rates/latest",
+        "https://dns.payapi.market/dns/full",
+        "https://email.payapi.market/verify",
+        "https://ipgeo.payapi.market/lookup/ip",
+        "https://postcode.payapi.market/lookup/postcode",
+        "https://qr.payapi.market/generate/basic"
+      ],
+      "verified_date": "2026-12-05",
+      "verified_at": "2026-12-05T22:32:56+00:00"
+    }
+  ]
+}
