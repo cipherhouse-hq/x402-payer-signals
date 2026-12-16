@@ -7,7 +7,9 @@ Raw x402 settlement counts mix all of these together. This package reads public 
 scores each payer of a seller with seven signals and a transparent classifier. The output is an
 estimate, not proof: see [Limits](#limits-and-false-positives).
 
-A hosted daily report built on this engine is published on the CipherHouse site.
+A hosted daily report built on this engine is published on the CipherHouse site:
+[x402.ratingplay.cc](https://x402.ratingplay.cc/?utm_source=github-readme&utm_medium=referral&utm_campaign=x402-payer-signals).
+See a [sample seller report](https://x402.ratingplay.cc/report/sample/?utm_source=github-readme&utm_medium=referral&utm_campaign=x402-payer-signals) for what it shows.
 
 ## Install
 
